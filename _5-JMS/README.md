@@ -6,7 +6,9 @@
 - **Также отдельно добавить API, которая будет отправлять сообщение на почту(почти тот же функционал, что и через кафку).**
 - **Написать интеграционные тесты для проверки отправки сообщения на почту.**
 
-$\color{red}{\textsf{ПЕРЕХОД  К BACKEND: }}$ [backend](src/main/java/org/example/_5jms)
+$\color{red}{\textsf{Переход к notification-service: }}$ [notification-service](https://github.com/ISilentI/aston-workspace/tree/main/_5-JMS-notification-service)
+
+$\color{red}{\textsf{Переход к backend: }}$ [backend](src/main/java/org/example/_5jms)
 
 # 1. Проверка существующих записей в БД:
 ![1](src/main/resources/content/1.PNG)
